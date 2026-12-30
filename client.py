@@ -1,5 +1,5 @@
 """
-AstrBot 元宝搜索插件 v1.0.0 - 腾讯云 API 客户端
+AstrBot 元宝搜索插件 v2.0.0 - 腾讯云 API 客户端
 
 功能描述：
 - 实现腾讯云 API 3.0 的 TC3-HMAC-SHA256 请求签名
@@ -7,8 +7,8 @@ AstrBot 元宝搜索插件 v1.0.0 - 腾讯云 API 客户端
 - 纯标准库 + aiohttp 实现，无需安装腾讯云 SDK
 
 作者: 往昔的涟漪
-版本: 1.0.0
-日期: 2026-10-21
+版本: 2.0.0
+日期: 2026-12-30
 """
 
 from __future__ import annotations

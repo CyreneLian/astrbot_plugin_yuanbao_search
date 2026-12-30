@@ -10,5 +10,24 @@
     "type": "string",
     "hint": "前往腾讯云官网 https://cloud.tencent.com 搜索 元宝搜索 进入控制台免费获取。",
     "default": ""
+  },
+  "use_research_model": {
+    "type": "bool",
+    "description": "使用联网模型总结",
+    "hint": "开启后对话模型只需说明搜索内容，插件会调用下方指定的联网模型，由它调用原始搜索工具检索并把相关内容较详细地总结后返回，避免大量无关搜索结果挤占对话上下文。开启此功能后建议在AstrBot设置中调大工具调用超时时间，避免超时无法返回结果。",
+    "default": false
+  },
+  "research_model_provider_id": {
+    "type": "string",
+    "description": "联网模型",
+    "hint": "仅在上面的开关开启时生效。选择一个支持工具调用（function calling）的模型作为联网检索专用模型；留空则回退到当前对话模型。",
+    "_special": "select_provider",
+    "default": ""
+  },
+  "research_request_max_retries": {
+    "type": "int",
+    "description": "调用尝试次数",
+    "hint": "联网模型请求遇到连接异常、超时或 429/5xx 等可重试错误时的最大尝试次数（包含首次请求），默认 2；填 1 表示不重试。仅在上面的开关开启时生效。",
+    "default": 2
   }
 }
