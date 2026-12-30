@@ -175,12 +175,6 @@ A: 依次检查：① 配置面板中的 `secret_id` 与 `secret_key` 是否都�
 
 ---
 
-## 📝 更新日志
-
-详见 [CHANGELOG.md](CHANGELOG.md)。
-
----
-
 ## 作者
 
 - 往昔的涟漪
